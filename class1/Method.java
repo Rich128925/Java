@@ -1,3 +1,4 @@
+package class1;
 // public class method {
 
 /// A method is a named block of code that performs a specific task and can be
@@ -111,7 +112,7 @@ public class Method {
     System.out.println("DR " + amount);
     return balance;
   }
-
+  
   public static void main(String[] args) {
     Scanner input = new Scanner(System.in);
     double balance = 500000;

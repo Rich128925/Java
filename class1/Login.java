@@ -1,3 +1,4 @@
+package class1;
 import java.util.Scanner;
 // Runs one block if the condition is true, and another if it’s false.
   // A company wants to build a simple logic authenatication system 
